@@ -408,6 +408,7 @@ html.booting,html.booting body{overflow:hidden}
 .boot-word span:nth-child(1){animation-delay:.95s}.boot-word span:nth-child(2){animation-delay:1.01s}.boot-word span:nth-child(3){animation-delay:1.07s}
 .boot-word span:nth-child(4){animation-delay:1.13s}.boot-word span:nth-child(5){animation-delay:1.19s}.boot-word span:nth-child(6){animation-delay:1.25s}
 .boot-word span:nth-child(7){animation-delay:1.31s}.boot-word span:nth-child(8){animation-delay:1.37s}.boot-word span:nth-child(9){animation-delay:1.43s}.boot-word span:nth-child(10){animation-delay:1.49s}
+.boot-team{margin-top:-6px;font-size:17px;font-weight:300;letter-spacing:.6em;padding-left:.6em;text-transform:uppercase;color:var(--accent-hi,#c9d6ff);text-shadow:0 0 14px rgba(var(--accent-rgb),.8);opacity:0;animation:fade .8s ease 1.55s forwards}
 .boot-sub{font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:rgba(255,255,255,.6);opacity:0;animation:fade .8s ease 1.7s forwards}
 .boot-bar{width:min(300px,60vw);height:3px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;opacity:0;animation:fade .5s ease 1.5s forwards}
 .boot-bar i{display:block;height:100%;width:100%;transform-origin:left;transform:scaleX(0);border-radius:99px;background:linear-gradient(90deg,var(--accent-mid,#4169e1),var(--accent-hi,#fff));animation:grow 1.65s cubic-bezier(.4,0,.2,1) 1.55s forwards;box-shadow:0 0 14px rgba(var(--accent-rgb),.9)}
@@ -450,7 +451,7 @@ html.calm .boot-beam,html.calm .boot-orb .shock,html.calm .boot-orb .ring2{displ
 html.calm .boot-orb .ring{animation:none;stroke-dashoffset:0}
 html.calm .boot-orb .ball{transform:none;opacity:0;animation:fade .6s ease .1s forwards}
 html.calm .boot-word span{transform:none;filter:none;animation:fade .6s ease .25s forwards}
-html.calm .boot-sub{animation-delay:.5s}html.calm .boot-bar{animation-delay:.4s}html.calm .boot-status{animation-delay:.6s}
+html.calm .boot-team{animation-delay:.4s}html.calm .boot-sub{animation-delay:.5s}html.calm .boot-bar{animation-delay:.4s}html.calm .boot-status{animation-delay:.6s}
 html.calm .boot-bar i{animation-duration:.9s;animation-delay:.5s}
 html.calm .boot-orbit{animation:fade .8s ease .2s forwards;z-index:0}
 html.calm .bo-x,html.calm .bo-y,html.calm .bo-turn{animation:none}
@@ -528,4 +529,4 @@ button.big{padding:calc(14px*var(--d)) 28px;font-size:calc(15.5px*var(--fs))}
 .bo-cv{position:absolute;left:50%;top:50%;width:1200px;height:1200px;margin:-600px 0 0 -600px;pointer-events:none;max-width:none}
 .bo-cv.back{z-index:0}.bo-cv.front{z-index:2}
 #boot.mx .boot-orbit{display:none}
-.boot-word,.boot-sub,.boot-bar,.boot-status{position:relative;z-index:3}
+.boot-word,.boot-team,.boot-sub,.boot-bar,.boot-status{position:relative;z-index:3}
